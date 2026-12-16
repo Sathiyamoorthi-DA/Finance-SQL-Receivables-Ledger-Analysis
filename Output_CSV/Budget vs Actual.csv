@@ -1,0 +1,7 @@
+account_name,budget,actual,variance,variance_pct,status
+"Sales Revenue",106104000,106043000,-61000,-0.1,Adverse
+"Cost of Goods Sold",72729000,72109240,-619760,-0.9,Favourable
+"Salaries & Wages",9398000,9268000,-130000,-1.4,Favourable
+Rent,2700000,2700000,0,0.0,Favourable
+Marketing,1757000,1767000,10000,0.6,Adverse
+Utilities,696000,695000,-1000,-0.1,Favourable

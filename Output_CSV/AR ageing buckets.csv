@@ -1,0 +1,6 @@
+ageing_bucket,invoices,outstanding,pct_of_total
+"1. Not due",11,4938000,17.7
+"2. 1-30 days",15,5414000,19.4
+"3. 31-60 days",5,1756000,6.3
+"4. 61-90 days",9,3532000,12.6
+"5. 90+ days",28,12333000,44.1

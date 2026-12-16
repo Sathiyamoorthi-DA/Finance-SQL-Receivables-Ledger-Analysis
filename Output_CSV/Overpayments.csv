@@ -1,0 +1,3 @@
+invoice_id,customer_name,amount,paid,excess_paid
+21,"Everest Enterprises",820000,880000,-60000
+31,"Lotus Industrial Supplies",569000,614000,-45000
