@@ -11,6 +11,14 @@ Provides management with a consolidated overview of billing, collections, outsta
   <img src="https://github.com/Sathiyamoorthi-DA/Finance-SQL-Receivables-Ledger-Analysis/blob/main/Screenshots/AR%20Ageing%20Buckets.png" alt="Monthly Billed Vs Collected" width="100%"/>
 </p>
 
+### 2 AR Outstanding:
+
+Provides management with a consolidated overview of billing, collections, outstanding receivables, overdue balances, and collection performance.
+
+<p align="center">
+  <img src="https://github.com/Sathiyamoorthi-DA/Finance-SQL-Receivables-Ledger-Analysis/blob/main/Screenshots/Outstanding_AR.png" alt="AR Outstanding" width="100%"/>
+</p>
+
 ## 2. Business questions answered
 - How old is the unpaid money (AR ageing) and what is DSO?
 - Which customers cause most of the overdue and who breached credit limits?
@@ -38,7 +46,7 @@ MySQL 8, MySQL Workbench, (Power BI / Excel for charts)
 - 2 duplicate invoices, 2 overpayments and 2 unapplied receipts found.
 
 ## 7. Screenshots
-(Add the images: ![Ageing](screenshots/q3_ageing.png))
+![Finance-SQL-Receivables-Ledger-Analysis](Screenshots/monthly%20p%26L.png))
 
 ## 8. SQL skills shown
 Joins, CTEs, CASE, window functions, views, aggregations, HAVING,
