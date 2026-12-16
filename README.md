@@ -1,8 +1,15 @@
 
 # Finance SQL Project: Receivables, Ledger & Budget Analysis
 
-## 1. Project overview
-(2 to 3 sentences) What this is, why you built it, and that it uses sample data.
+## 🖼️ Dashboard Preview
+
+### 1️⃣Monthly Billed Vs Collected:
+
+Provides management with a consolidated overview of billing, collections, outstanding receivables, overdue balances, and collection performance.
+
+<p align="center">
+  <img src="https://github.com/Sathiyamoorthi-DA/Finance-SQL-Receivables-Ledger-Analysis/blob/main/Screenshots/AR%20Ageing%20Buckets.png" alt="Monthly Billed Vs Collected" width="100%"/>
+</p>
 
 ## 2. Business questions answered
 - How old is the unpaid money (AR ageing) and what is DSO?
